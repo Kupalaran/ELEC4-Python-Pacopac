@@ -1,7 +1,6 @@
 # Name:     Pacopac,Ace M.
 # Section:  IV-BSIT A
 
-
 import student_utils                                    
 from student_utils import get_highest, get_lowest      
 from datetime import datetime                          
