@@ -30,7 +30,7 @@ def read_grade(prompt):
 
 
 def main():
-    print("=== Student Grade Report - Your Name ===")
+    print("=== Student Grade Report ===")
     count = read_count()
     grades = []
     for i in range(count):
