@@ -65,7 +65,7 @@ class Section:
 
 # ---------- Main program ----------
 
-print("=== Student Management System - Your Name ===\n")
+print("=== Student Management System ===\n")
 
 # Subject objects
 python_subject = Subject("ELEC4", "Python Programming", 3)
