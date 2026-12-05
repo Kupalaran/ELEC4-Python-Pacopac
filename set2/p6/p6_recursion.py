@@ -71,7 +71,7 @@ def read_whole_number(prompt, minimum, maximum):
 
 def main():
     while True:
-        print("\n=== Recursion Toolkit - Your Name ===")
+        print("\n=== Recursion Toolkit ===")
         print("[1] Factorial")
         print("[2] Fibonacci")
         print("[3] Sum of 1 to n")
