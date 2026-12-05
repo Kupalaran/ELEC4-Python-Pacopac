@@ -1,0 +1,6 @@
+26-LN-0001|Carlos Yulo|BSIT-A|86.00
+26-LN-0002|Janice Mercado|BSIT A|89.00
+26-LN-0003|Hannah Montana|BSIT A|97.00
+26-LN-0004|Claire Aquino|BSIT A|98.00
+26-LN-0005|Jane De Vera|BSIT A|96.00
+26-LN-0006|Jake Vargas|BSIT B|86.00
